@@ -57,11 +57,12 @@ Copy-Item -Recurse radarward-skills\skills\radarward-site-check "$HOME\.claude\s
 
 ## Kullanım
 
-Ajanınıza doğal dille yazın:
+Ajanınıza doğal dille, Türkçe ya da İngilizce yazın:
 
 - "example.com sitemi kontrol et"
 - "SSL sertifikamın süresi ne zaman doluyor?"
-- "Is Googlebot or ChatGPT blocked on example.com?"
+- "Googlebot ya da ChatGPT example.com sitesinde engelli mi?"
+- "Check my website example.com"
 
 Claude Code'da `/radarward-site-check` ile doğrudan da çağırabilirsiniz.
 
@@ -74,7 +75,7 @@ node scripts/radarward-check.mjs example.com --kind ssl --json
 sh scripts/radarward-check.sh example.com robots
 ```
 
-`.sh` betiği `jq` kuruluysa okunabilir özet, değilse API'nin JSON yanıtını yazdırır.
+`.sh` betiği `jq` kuruluysa okunabilir özet, değilse API'nin JSON yanıtını yazdırır. Betik mesajları ve API metinleri şu anda Türkçedir; ajanınız sizin dilinizde yanıt verir.
 
 ### Kontrol türleri
 
@@ -87,7 +88,7 @@ sh scripts/radarward-check.sh example.com robots
 
 ## Canlı örnek çıktı
 
-25 Aralık 2026'da `example.com` için alındı:
+25 Aralık 2026'da `example.com` için alındı, özgün Türkçe hâliyle:
 
 ```text
 example.com: Ön kontrol skoru 75/100. 3 düzeltilecek, 6 iyileştirilebilecek, 10 sorunsuz madde.
@@ -103,6 +104,8 @@ example.com: Ön kontrol skoru 75/100. 3 düzeltilecek, 6 iyileştirilebilecek, 
 [İYİLEŞTİRİN] Asıl adres (canonical)
   Sayfa asıl adresini bildirmiyor; aynı içerik birden çok adreste açılıyorsa sıralama bölünebilir.
 ```
+
+Özetle: ön kontrol skoru 75/100; 3 düzeltilecek, 6 iyileştirilebilecek ve 10 sorunsuz madde var. Düzeltilecekler (`DÜZELTİN`): eksik güvenlik başlıkları, meta açıklama ve ana başlık (H1). İyileştirilebilecekler (`İYİLEŞTİRİN`): eksik site haritası ve asıl adres (canonical).
 
 ## Sınırlar ve gizlilik
 
