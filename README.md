@@ -130,6 +130,8 @@ Plans and current prices: [radarward.com/fiyatlandirma](https://radarward.com/fi
 
 - [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp): Connect your monitored sites to your AI assistant, with read and write tools (Pro and above). Existing keys stay read-only; writing needs a key with read and write access.
 - [radarward-examples](https://github.com/Radarwardbot/radarward-examples): curl, Node.js, Python and GitHub Actions examples.
+- [radarward-check](https://github.com/Radarwardbot/radarward-check): Free open-source command-line tool and GitHub Action for a one-time website check.
+- [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring): Curated list of tools and resources for technical SEO and website monitoring.
 
 ## License
 

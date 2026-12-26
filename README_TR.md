@@ -130,6 +130,8 @@ Paketler ve güncel fiyatlar: [radarward.com/fiyatlandirma](https://radarward.co
 
 - [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp): İzlenen sitelerinizi yapay zekâ asistanınıza bağlayın; okuma ve yazma araçları vardır (Pro ve üzeri). Eski anahtarlar salt okunur kalır; yazma için okuma ve yazma erişimli anahtar gerekir.
 - [radarward-examples](https://github.com/Radarwardbot/radarward-examples): curl, Node.js, Python ve GitHub Actions örnekleri.
+- [radarward-check](https://github.com/Radarwardbot/radarward-check): Tek seferlik site kontrolü için ücretsiz, açık kaynaklı komut satırı aracı ve GitHub Action.
+- [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring): Teknik SEO ve web sitesi izleme araçları ile kaynaklarının seçilmiş listesi.
 
 ## Lisans
 
